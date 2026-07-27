@@ -12,23 +12,32 @@
         button { background: #007bff; color: white; border: none; padding: 0.75rem 1.5rem; border-radius: 4px; cursor: pointer; font-size: 1rem; width: 100%; }
         button:disabled { background: #ccc; }
         #status { margin-top: 1rem; font-weight: bold; }
-        #ios-hint { color: #856404; background-color: #fff3cd; border: 1px solid #ffeeba; padding: 1rem; margin-top: 1rem; border-radius: 4px; }
+        #ios-hint { color: #856404; background-color: #fff3cd; border: 1px solid #ffeeba; padding: 1rem; margin-top: 1rem; border-radius: 4px; font-size: 0.9rem; }
+        .install-guide { font-size: 0.85rem; color: #555; margin-top: 1.5rem; border-top: 1px solid #eee; padding-top: 1rem; }
+        .install-guide b { color: #000; }
+        .install-guide p { margin: 0.5rem 0; }
     </style>
 </head>
-<body>
-    <h1>Booklet Maker</h1>
+<body lang="de">
+    <h1 id="title">Booklet Maker</h1>
     <div class="card">
         <input type="file" id="pdf-input" accept=".pdf">
         <div id="status"></div>
         <button id="download-btn" class="hidden">Download Booklet</button>
 
         <div id="print-hint" class="hint hidden">
-            <strong>Druck-Hinweis:</strong><br>
-            Querformat, beidseitig, über die <b>kurze Kante</b> drehen.
+            <strong id="print-hint-title">Druck-Hinweis:</strong><br>
+            <span id="print-hint-text">Querformat, beidseitig, über die <b>kurze Kante</b> drehen.</span>
         </div>
 
         <div id="ios-hint" class="hidden">
-            Für iOS: Tippe auf das <span style="font-size: 1.2rem">📤</span> Icon und wähle <b>"Zum Home-Bildschirm"</b>.
+            Für iOS: Tippe auf das <span style="font-size: 1.2rem">📤</span> Icon und wähle <b class="home-screen">"Zum Home-Bildschirm"</b>.
+        </div>
+
+        <div id="install-guide" class="install-guide">
+            <strong id="install-title">Install to Home Screen:</strong>
+            <p id="android-inst">📱 <b>Android:</b> Öffne die Seite in Chrome. Tippe auf die drei Punkte (⋮) oben rechts und wähle "App installieren" oder "Zum Startbildschirm hinzufügen".</p>
+            <p id="ios-inst">🍎 <b>iOS:</b> Öffne die Seite in Safari. Tippe unten auf das Teilen-Icon (Quadrat mit Pfeil) und wähle "Zum Home-Bildschirm".</p>
         </div>
     </div>
 
